@@ -29,3 +29,5 @@ This is an acknowledgement page where it displays the user name of the registere
 The User after logging in is displayed the user details, the user can update or delete the details.
 
 ![](https://github.com/BhavyaTeja/ASE_Lab10/blob/master/Documentation/Screen%20Shot%202017-04-04%20at%2010.32.33%20PM.png)
+
+The amazon web services link is Sample-env.ufaqmup6hm.us-west-2.elasticbeanstalk.com
